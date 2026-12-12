@@ -6,6 +6,15 @@ class Nim < Formula
   license "Apache-2.0"
   depends_on "rust" => :build
 
+  def caveats
+    <<~EOS
+      This is not the Nim language compiler.
+      Install this formula with:
+        brew install nimasrn/nim/nim
+      `brew install nim` is the Nim compiler from Homebrew core.
+    EOS
+  end
+
   def install
     cd "codex-rs" do
       system "cargo", "install", "--locked", "--path", "cli", "--bin", "nim", "--root", prefix
