@@ -4,6 +4,7 @@ class Nim < Formula
   url "https://github.com/nimasrn/nim/archive/87c66a919e1023480ceb1f1060db87e3bf4f1248.tar.gz"
   sha256 "d5ea507d7db4f5e5e93e70fe0adbfbca41ea7988d83c87d9a05b1c917fe4ee43"
   license "Apache-2.0"
+  version "2.0.0"
   depends_on "rust" => :build
 
   def caveats
