@@ -1,8 +1,8 @@
 class Nim < Formula
   desc "An engineering team in one CLI"
   homepage "https://github.com/nimasrn/nim"
-  url "https://github.com/nimasrn/nim/archive/01601466d4a286410bbf4391f8ad60f8a35f5cb3.tar.gz"
-  sha256 "5669658deb9636200ef041304d7c6715ed637200ac2249c4aee07503cc973771"
+  url "https://github.com/nimasrn/nim/archive/87c66a919e1023480ceb1f1060db87e3bf4f1248.tar.gz"
+  sha256 "d5ea507d7db4f5e5e93e70fe0adbfbca41ea7988d83c87d9a05b1c917fe4ee43"
   license "Apache-2.0"
   depends_on "rust" => :build
 
